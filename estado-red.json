@@ -1,10 +1,10 @@
 {
   "circuito": "AL52",
-  "estado": "off",
-  "desde": "2026-12-17T13:03:50+00:00",
-  "msg_id": 125450,
-  "visto": 125506,
-  "actualizado": "2026-12-17T15:28:09+00:00",
+  "estado": "on",
+  "desde": "2026-12-17T18:25:42+00:00",
+  "msg_id": 125582,
+  "visto": 125632,
+  "actualizado": "2026-12-17T19:55:11+00:00",
   "fuente": "t.me/EmpresaElectricaDeLaHabana",
   "version": 2
 }
